@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rageval"
+version = "0.1.0"
+description = "Score RAG answers for faithfulness, retrieval quality and refusals, and fail CI on real regressions."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Nikhil Bhatt" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+rageval = "rageval.cli:main"
+
+[tool.setuptools]
+packages = ["rageval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

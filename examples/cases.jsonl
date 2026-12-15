@@ -1,0 +1,12 @@
+{"id": "q01", "question": "How long do I have to return a bike?", "reference": "You can return a bike within 30 days of delivery if it is unridden and in the original box.", "gold_contexts": ["returns"], "tags": ["policy"]}
+{"id": "q02", "question": "Is crash damage covered by the warranty?", "reference": "No, crash damage is not covered by the warranty.", "gold_contexts": ["warranty"], "tags": ["policy"]}
+{"id": "q03", "question": "How much does express shipping cost?", "reference": "Express shipping costs 19 euros and arrives in 1 to 2 business days.", "gold_contexts": ["shipping"], "tags": ["orders"]}
+{"id": "q04", "question": "What frame size fits a 178 cm rider?", "reference": "A rider of 178 cm usually fits a size L frame.", "gold_contexts": ["sizing"], "tags": ["product"]}
+{"id": "q05", "question": "How much is a service after the free one?", "reference": "A standard service costs 69 euros and includes brake and gear adjustment.", "gold_contexts": ["service"], "tags": ["service"]}
+{"id": "q06", "question": "What is the e-bike battery range?", "reference": "The battery has a range of up to 90 km in eco mode.", "gold_contexts": ["ebike-battery"], "tags": ["product"]}
+{"id": "q07", "question": "How long is the e-bike battery covered?", "reference": "Batteries are covered for 2 years or 500 charge cycles, whichever comes first.", "gold_contexts": ["ebike-battery", "warranty"], "tags": ["policy", "product"]}
+{"id": "q08", "question": "Which cities have Larkspur stores?", "reference": "Larkspur has stores in Utrecht, Ghent and Lyon.", "gold_contexts": ["stores"], "tags": ["stores"]}
+{"id": "q09", "question": "Can I pay for a bike in instalments?", "reference": "Bikes over 800 euros can be paid in 12 monthly instalments with 0 percent interest, subject to a credit check.", "gold_contexts": ["financing"], "tags": ["orders"]}
+{"id": "q10", "question": "When will my refund arrive?", "reference": "Refunds go back to the original payment method within 5 business days.", "gold_contexts": ["returns"], "tags": ["policy"]}
+{"id": "q11", "question": "Do you ship to Canada?", "reference": null, "gold_contexts": [], "tags": ["orders", "unanswerable"]}
+{"id": "q12", "question": "Can I rent a bike for a weekend?", "reference": null, "gold_contexts": [], "tags": ["unanswerable"]}

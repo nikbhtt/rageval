@@ -1,0 +1,27 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Demo regression gate fails on the bad candidate
+        run: |
+          set +e
+          python -m rageval.demo /tmp/demo
+          code=$?
+          set -e
+          test "$code" -eq 1
+          python -c "import json; r=json.load(open('/tmp/demo/compare.json')); assert sorted(r['regressions'])==['answer_f1','context_precision','context_recall','faithfulness'], r['regressions']; print(r['regressions'])"
+      - name: Baseline compared with itself passes
+        run: rageval compare /tmp/demo/baseline.json /tmp/demo/baseline.json
